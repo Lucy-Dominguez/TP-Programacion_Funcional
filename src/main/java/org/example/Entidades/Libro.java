@@ -1,0 +1,18 @@
+package org.example.Entidades;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Builder
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+
+public class Libro {
+    private String titulo;
+    private String autor;
+    private int paginas;
+    private double precio;
+}
